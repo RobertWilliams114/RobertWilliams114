@@ -1,6 +1,6 @@
 # Hi, I'm Robert Williams
 
-CS junior at **New Jersey Institute of Technology** (graduating May 2027) with a minor in Applied Mathematics. I build ML systems and backend APIs.
+CS senior at **New Jersey Institute of Technology** (graduating May 2027) with a minor in Applied Mathematics. I build ML systems and backend APIs.
 
 ## Featured Projects
 
