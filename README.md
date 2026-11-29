@@ -4,7 +4,7 @@ CS senior at **New Jersey Institute of Technology** (graduating May 2027) with a
 
 ## Featured Projects
 
-### [ML Model Registry & Deployment Platform](https://github.com/RobertWilliams114/Reusable_Model_Registry)
+### [ML Model Registry & Deployment Platform](https://github.com/RobertWilliams114/model_registry)
 Full-stack model registry with **FastAPI**, **PostgreSQL**, and **AWS S3** integration. Supports versioned model storage, state transitions (staging → production), pre-signed URL artifact uploads with SSE-KMS encryption, and containerized deployment via **Docker**.
 
 ### [Time-Series Air Quality Forecasting](https://github.com/RobertWilliams114/pollution_LSTM)
